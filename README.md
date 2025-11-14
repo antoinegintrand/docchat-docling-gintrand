@@ -90,6 +90,8 @@ The table below compares the performance of the **initial Markdown-only handler*
 - For GPU acceleration, ensure **NVIDIA drivers** and **CUDA** are installed
 - Minimum VRAM recommended: depends on your local Granite LLM
 
+- install granite-3.1-8b-instruct-q4_k_m.gguf from **Hugging Face**
+
 ### **1️⃣ Clone the Repository**  
 ```bash
 git clone https://github.com/antoinegintrand/docchat-docling-gintrand.git docchat
