@@ -89,8 +89,8 @@ The table below compares the performance of the **initial Markdown-only handler*
 - Install Docker
 - For GPU acceleration, ensure **NVIDIA drivers** and **CUDA** are installed
 - Minimum VRAM recommended: depends on your local Granite LLM
-
-- install granite-3.1-8b-instruct-q4_k_m.gguf from **Hugging Face**
+- download the file granite-3.1-8b-instruct-q4_k_m.gguf from **Hugging Face** and put it in the models folder
+ 
 
 ### **1️⃣ Clone the Repository**  
 ```bash
