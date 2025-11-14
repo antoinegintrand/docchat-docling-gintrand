@@ -1,0 +1,21 @@
+comparison of scores retrivial for google report chunk containing Singapore PUE : 
+
+update handler (markdown  + [header + row text table] extraction + fine_splitting & table preserving) : 
+(chunk 1678, Vect. Emb. = [score=0.6619,rank=3], BM25_rank = 1, Hybrid_rank=1) 
+Total document content length: 3996 characters
+
+update handler (markdown  + [header + row text table] extraction) : 
+(chunk 309, Vect. Emb. = [score=1.067,rank=11], BM25_rank = 6, Hybrid_rank=13) 
+Total document content length: 65946 characters
+
+update handler (markdown + row text table extraction) : 
+(chunk 309, Vect. Emb. = [score=1.0898,rank=11], BM25_rank = 12, Hybrid_rank=17)
+Total document content length: 65946 characters
+
+initial handler (markdown) : 
+(chunk 309, Vect. Emb. = [score=1.1369,rank=12], BM25_rank = 3, Hybrid_rank=12)
+Total document content length: 65946 characters
+
+
+
+
